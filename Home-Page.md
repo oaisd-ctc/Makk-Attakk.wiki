@@ -1,1 +1,0 @@
-Welcome to the Makk-Attakk wiki! Here is where the player, enemies and all other information will be.
