@@ -35,4 +35,4 @@ July 6 - "Matt" Makk lights multiple fires on the swamp causing mass destruction
 
 July 6 - "Matt" Makk eats cooked alligator found in swamp
 
-July 7 - "Matt" Makk is arrested and put in a high security prison for 35 years for escaping prison, identity theft, arson and violation of Animal Code 23.1Dc
+July 7 - "Matt" Makk is arrested and put in a high security prison for 35 years for escaping prison, identity theft, arson and violation of [Animal Code 23.1Dc](https://github.com/oaisd-ctc/Makk-Attakk/wiki/Animal-Code-23.1Dc)
